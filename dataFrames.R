@@ -67,6 +67,10 @@ new_st_id = st_df$ID * 2 #permanently changes the ID values in data frame
 new_st_id
 st_df
 
+#extra: combing 2 data frames using cbind() or rbind();
+combined_df = cbind(df, st_df)
+combined_df
+
 
 
 
