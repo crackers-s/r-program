@@ -43,11 +43,11 @@ excel_sheets(df_path)
 data_frame = read_excel(df_path, sheet = "mtcars", range = "A1:B5", col_names = TRUE ) #retruns range A1 to B5 in excel style
 dim(data_frame) #retruns dim 4x2 as it counts the column headers
 
-#using cell_rows() function in range argument:
+#method 3: using cell_rows() function in range argument:
 data_frame = read_excel(df_path, range = cell_rows(1:6), col_names = TRUE)
 dim(data_frame) #retruns 5 rows including the column headers
 
-#using cell_cols() function in range argument:
+#method 4: using cell_cols() function in range argument:
 data_frame = read_excel(df_path, range = cell_cols("A:B"), col_names = TRUE)
 dim(data_frame) #returns column A & B with all its  rows
 
